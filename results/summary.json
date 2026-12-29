@@ -1,0 +1,91 @@
+{
+  "scenarios": [
+    {
+      "name": "GPS (course check)",
+      "source": "navipedia GPS space segment",
+      "a_km": 26560.0,
+      "e": 0.0,
+      "period_h": 11.966043733573317,
+      "drift_us_per_day_analytic": 38.57386728927717,
+      "drift_us_per_day_numeric": 38.57386728924743,
+      "gr_us_per_day": 45.683490168540786,
+      "sr_us_per_day": -7.109622879340995,
+      "ecc_amplitude_ns": 0.0,
+      "max_numeric_vs_analytic_ns": 2.6134693367763084e-07,
+      "vis_viva_vs_components_rel": 3.723416984198703e-16,
+      "pos_error_drift_km_per_day": 11.564154489218197,
+      "pos_error_amplitude_m": 0.0
+    },
+    {
+      "name": "Galileo nominal",
+      "source": "GSC orbital parameters",
+      "a_km": 29599.8,
+      "e": 0.0,
+      "period_h": 14.07802216594507,
+      "drift_us_per_day_analytic": 40.79630467813713,
+      "drift_us_per_day_numeric": 40.79630467807496,
+      "gr_us_per_day": 47.16511509440994,
+      "sr_us_per_day": -6.368810416395435,
+      "ecc_amplitude_ns": 0.0,
+      "max_numeric_vs_analytic_ns": 5.588520098076533e-07,
+      "vis_viva_vs_components_rel": 4.149563179551384e-16,
+      "pos_error_drift_km_per_day": 12.230424456775628,
+      "pos_error_amplitude_m": 0.0
+    },
+    {
+      "name": "GSAT0201 (E18)",
+      "source": "GSC orbital parameters",
+      "a_km": 27977.6,
+      "e": 0.162,
+      "period_h": 12.936719592780786,
+      "drift_us_per_day_analytic": 39.67038726689547,
+      "drift_us_per_day_numeric": 39.67064565753395,
+      "gr_us_per_day": 46.41463268234471,
+      "sr_us_per_day": -6.743987024810823,
+      "ecc_amplitude_ns": 380.6954800919126,
+      "max_numeric_vs_analytic_ns": 6.474353930578658e-05,
+      "vis_viva_vs_components_rel": 9.045383648545001e-16,
+      "pos_error_drift_km_per_day": 11.892882908554492,
+      "pos_error_amplitude_m": 114.12963372624453
+    },
+    {
+      "name": "GSAT0201, e=0.170",
+      "source": "CelesTrak TLE, Dec 2026 (sensitivity)",
+      "a_km": 27977.6,
+      "e": 0.17,
+      "period_h": 12.936719592780786,
+      "drift_us_per_day_analytic": 39.67038726689547,
+      "drift_us_per_day_numeric": 39.670665990620556,
+      "gr_us_per_day": 46.414642848887674,
+      "sr_us_per_day": -6.743976858267714,
+      "ecc_amplitude_ns": 399.4952568865749,
+      "max_numeric_vs_analytic_ns": 6.871158373181196e-05,
+      "vis_viva_vs_components_rel": 9.070158516575907e-16,
+      "pos_error_drift_km_per_day": 11.892882908554492,
+      "pos_error_amplitude_m": 119.76566502136772
+    },
+    {
+      "name": "Galileo nominal, monopole ground",
+      "source": "sensitivity",
+      "a_km": 29599.8,
+      "e": 0.0,
+      "period_h": 14.07802216594507,
+      "drift_us_per_day_analytic": 40.76372585174618,
+      "drift_us_per_day_numeric": 40.763725851692264,
+      "gr_us_per_day": 47.132536268223994,
+      "sr_us_per_day": -6.368810416395435,
+      "ecc_amplitude_ns": 0.0,
+      "max_numeric_vs_analytic_ns": 6.683564292286892e-07,
+      "vis_viva_vs_components_rel": 4.149563179551384e-16,
+      "pos_error_drift_km_per_day": 12.220657570333133,
+      "pos_error_amplitude_m": 0.0
+    }
+  ],
+  "j2_check": {
+    "integrator_check_max_r_err_m": 1.551210880279541e-05,
+    "j2_minus_kepler_slope_ns_per_day": 0.20643433949985843,
+    "j2_minus_kepler_residual_p2p_ns": 0.6847639649485322,
+    "orbit_r_min_km": 23445.228512395253,
+    "orbit_r_max_km": 32510.716211740444
+  }
+}

@@ -1,0 +1,36 @@
+1. Eccentricity correction (GSAT0201, a = 27977.6 km, e = 0.162)
+   periodic term before correction: peak 380.7 ns
+   Kepler orbit, after dt_r = F e sqrt(A) sin E: max 6.47e-05 ns
+   orbit with J2, after dt_r = -2 r.v/c^2 and a fitted clock rate: peak 0.072 ns, rms 0.042 ns (2.2 cm of range)
+
+2. Drift against orbit radius (circular orbits)
+   speed and gravity cancel at radius 9546 km (altitude 3167 km)
+   ISS            a =     6793 km   drift   -24.40 us/day
+   GPS            a =    26560 km   drift   +38.57 us/day
+   Galileo        a =    29600 km   drift   +40.80 us/day
+   Geostationary  a =    42164 km   drift   +46.58 us/day
+
+3. Factory frequency offset
+   GPS: fraction -4.4646e-10 (IS-GPS-200: -4.4647e-10), 10.23 MHz becomes 10229999.99543 Hz (IS-GPS-200: 10229999.99543 Hz)
+   Galileo: fraction -4.7218e-10 (Mudrak et al. 2015: -4.7219e-10), not applied on board
+
+4. Step-size test (GSAT0201, 10 days, numerical sum against closed formula)
+   dt =      1 s   max error 6.628e-07 ns
+   dt =     10 s   max error 6.474e-05 ns
+   dt =     60 s   max error 2.331e-03 ns
+   dt =    300 s   max error 5.827e-02 ns
+   dt =    900 s   max error 5.246e-01 ns
+
+5. Ground clock latitude (Galileo nominal orbit, sea level)
+   lat  0.00 deg  ground speed  465.1 m/s  gravity +47.165  speed -6.369  total +40.796 us/day
+   lat 48.85 deg  ground speed  306.6 m/s  gravity +47.224  speed -6.428  total +40.796 us/day
+   lat 90.00 deg  ground speed    0.0 m/s  gravity +47.269  speed -6.473  total +40.796 us/day
+
+6. Sagnac effect, largest value for a satellite above 5 deg elevation
+   GPS, equator                130.0 ns  ( 39.0 m)
+   GPS, Paris                   85.7 ns  ( 25.7 m)
+   Galileo, equator            146.1 ns  ( 43.8 m)
+   Galileo, Paris               96.3 ns  ( 28.9 m)
+   GSAT0201 apogee, equator    161.3 ns  ( 48.4 m)
+   GSAT0201 apogee, Paris      106.5 ns  ( 31.9 m)
+

@@ -1,0 +1,51 @@
+{
+  "receiver": {
+    "lat_deg": 48.85,
+    "lon_deg": 2.35,
+    "min_elevation_deg": 10.0
+  },
+  "satellites_in_view": {
+    "min": 5,
+    "max": 10
+  },
+  "gsat0201_visible_fraction": 0.2604166666666667,
+  "range_error_one_day_km": {
+    "Galileo nominal": 12.230424456775628,
+    "GSAT0201": 11.892882908554492,
+    "difference_m": 337.54154822113605
+  },
+  "A_common_drift_position_m": {
+    "mean": 4.5189018038004895e-09,
+    "max": 1.522505909602327e-08,
+    "epochs": 288
+  },
+  "A_receiver_clock_error_us": {
+    "mean": -40.7963046781355,
+    "max": -40.79630467810439,
+    "epochs": 288,
+    "value_first_epoch": -40.796304678141475
+  },
+  "B_gsat0201_in_fix_position_m": {
+    "mean": 175.90819617630257,
+    "max": 321.7901079587113,
+    "epochs": 75
+  },
+  "C_eccentricity_only_position_m": {
+    "mean": 40.68454676259541,
+    "max": 98.7919587884318,
+    "epochs": 75
+  },
+  "C_range_error_m": {
+    "mean": 72.44493877372209,
+    "max": 114.12962819835275,
+    "epochs": 75
+  },
+  "D_sagnac_ignored_position_m": {
+    "mean": 26.298139385411545,
+    "max": 27.608786313862094,
+    "epochs": 288
+  },
+  "D_sagnac_east_component_m": {
+    "mean": 26.244200050275353
+  }
+}

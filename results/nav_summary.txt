@@ -1,0 +1,8 @@
+Position fix in Paris, Galileo reference constellation, one day (every 5 min)
+  satellites above 10 deg: 5 to 10, GSAT0201 visible 26 % of the time
+  range error after one day: 12.23 km (nominal), 11.89 km (GSAT0201), difference 338 m
+
+A. same drift on every satellite:   position error mean 4.52e-09 m, max 1.52e-08 m; receiver clock wrong by -40.80 us
+B. GSAT0201 in the fix (own drift):  position error mean 176 m, max 322 m (75 epochs)
+C. eccentricity term only:           position error mean 40.7 m, max 98.8 m (range error up to 114 m)
+D. Sagnac ignored:                   position error mean 26.3 m, max 27.6 m (east component mean +26.2 m)

@@ -1,0 +1,41 @@
+{
+  "data": {
+    "satellite": "E18",
+    "orbit_files": [
+      "ESA0MGNFIN_20181260000_01D_05M_ORB.SP3.gz",
+      "ESA0MGNFIN_20181270000_01D_05M_ORB.SP3.gz",
+      "ESA0MGNFIN_20181280000_01D_05M_ORB.SP3.gz"
+    ],
+    "clock_file": "ESA0MGNFIN_20181270000_01D_30S_CLK.CLK.gz",
+    "source": "http://navigation-office.esa.int/products/gnss-products/2000/",
+    "span_h": 70.90833333333333,
+    "orbits_used": 5
+  },
+  "orbit": {
+    "a_real_km": 27977.78988825557,
+    "e_real": 0.16500625484560913,
+    "period_h": 12.936851298249685,
+    "a_gsc_km": 27977.6,
+    "e_gsc": 0.162,
+    "r_min_km": 23360.895738405674,
+    "r_max_km": 32593.764698209285
+  },
+  "drift_us_day": {
+    "real_orbit_integrated": 39.670317221456706,
+    "model_with_real_a": 39.67052670312006,
+    "model_with_gsc_a": 39.67038726689547,
+    "real_orbit_with_J2": 39.67027404297159
+  },
+  "periodic_ns": {
+    "real_orbit_integrated": 387.96053885808095,
+    "real_orbit_formula_2rv": 387.7445765721072,
+    "model_with_real_a_e": 387.761410993918,
+    "model_with_gsc_a_e": 380.6954800919126
+  },
+  "real_clock": {
+    "apparent_rate_us_day": -2.447030287266303,
+    "residual_rms_ns": 0.38782603255715353,
+    "residual_peak_ns": 0.6583566729972956,
+    "correction_removed_by_esa_peak_ns": 387.7681598772185
+  }
+}

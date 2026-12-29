@@ -1,0 +1,99 @@
+{
+  "ecc_correction": {
+    "before_peak_ns": 380.6954223250753,
+    "kepler_after_max_ns": 6.474011221048199e-05,
+    "j2_before_peak_ns": 406.52430403336155,
+    "j2_after_peak_ns": 0.07233666067196451,
+    "j2_after_rms_ns": 0.042202475726274606,
+    "j2_after_range_error_cm": 2.168598530636017
+  },
+  "drift_vs_radius": {
+    "zero_drift_radius_km": 9545.508840673612,
+    "zero_drift_altitude_km": 3167.3718406736125,
+    "marks_us_day": {
+      "ISS": -24.397145704293997,
+      "GPS": 38.57386728927717,
+      "Galileo": 40.79630467813713,
+      "Geostationary": 46.58266709238928
+    }
+  },
+  "factory_offset": {
+    "gps_fraction": -4.464567973295968e-10,
+    "gps_fraction_ICD": -4.4647e-10,
+    "gps_frequency_Hz": 10229999.995432748,
+    "gps_frequency_ICD_Hz": 10229999.99543,
+    "galileo_fraction": -4.721794522932539e-10,
+    "galileo_fraction_Mudrak2015": -4.7219e-10
+  },
+  "step_size": [
+    {
+      "dt_s": 1.0,
+      "max_error_ns": 6.627727880403889e-07
+    },
+    {
+      "dt_s": 10.0,
+      "max_error_ns": 6.474353930578658e-05
+    },
+    {
+      "dt_s": 60.0,
+      "max_error_ns": 0.0023307187343307723
+    },
+    {
+      "dt_s": 300.0,
+      "max_error_ns": 0.058270379854293876
+    },
+    {
+      "dt_s": 900.0,
+      "max_error_ns": 0.5246031827802096
+    }
+  ],
+  "ground_latitude": [
+    {
+      "lat_deg": 0.0,
+      "ground_speed_m_s": 465.10108489755,
+      "gr_us_day": 47.16511509451995,
+      "sr_us_day": -6.368810416382822,
+      "total_us_day": 40.796304678137126
+    },
+    {
+      "lat_deg": 48.85,
+      "ground_speed_m_s": 306.63417169343955,
+      "gr_us_day": 47.22389776075046,
+      "sr_us_day": -6.427593082613334,
+      "total_us_day": 40.796304678137126
+    },
+    {
+      "lat_deg": 90.0,
+      "ground_speed_m_s": 2.857503442515348e-14,
+      "gr_us_day": 47.26909203784508,
+      "sr_us_day": -6.47278735970795,
+      "total_us_day": 40.796304678137126
+    }
+  ],
+  "sagnac": {
+    "GPS, equator": {
+      "max_ns": 129.95831829128352,
+      "max_m": 38.96052367809024
+    },
+    "GPS, Paris": {
+      "max_ns": 85.67818303923413,
+      "max_m": 25.685673090305908
+    },
+    "Galileo, equator": {
+      "max_ns": 146.08789283918344,
+      "max_m": 43.796048478299404
+    },
+    "Galileo, Paris": {
+      "max_ns": 96.28551831129376,
+      "max_m": 28.865672204346765
+    },
+    "GSAT0201 apogee, equator": {
+      "max_ns": 161.30878032403658,
+      "max_m": 48.359155750324966
+    },
+    "GSAT0201 apogee, Paris": {
+      "max_ns": 106.45063883877326,
+      "max_m": 31.9130986731461
+    }
+  }
+}

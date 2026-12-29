@@ -1,0 +1,5 @@
+Real data for E18 (GSAT0201), 6 to 8 May 2018, ESA/ESOC final products
+  orbit: a = 27977.8 km, e = 0.1650, period 12.94 h  (GSC table: 27977.6 km, 0.162)
+  drift:  real orbit 39.670 us/day, model with real a 39.671, model with GSC a 39.670, real orbit with J2 39.6703
+  periodic term (half peak to peak): real orbit 388.0 ns, 2 r.v/c^2 on real orbit 387.7 ns, model with real a, e 387.8 ns, model with GSC a, e 380.7 ns
+  real clock on 7 May 2018: apparent rate -2.447 us/day; after a quadratic clock model the residual is rms 0.388 ns, peak 0.658 ns (correction already removed by ESA: peak 387.8 ns)

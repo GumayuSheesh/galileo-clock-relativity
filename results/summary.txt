@@ -1,0 +1,20 @@
+scenario                               a[km]      e   T[h]  drift[us/d]      GR      SR  ecc amp[ns] range err[km/d]
+GPS (course check)                   26560.0  0.000  11.97       38.574   45.68   -7.11          0.0           11.56
+Galileo nominal                      29599.8  0.000  14.08       40.796   47.17   -6.37          0.0           12.23
+GSAT0201 (E18)                       27977.6  0.162  12.94       39.670   46.41   -6.74        380.7           11.89
+GSAT0201, e=0.170                    27977.6  0.170  12.94       39.670   46.41   -6.74        399.5           11.89
+Galileo nominal, monopole ground     29599.8  0.000  14.08       40.764   47.13   -6.37          0.0           12.22
+
+Checks (per scenario):
+  GPS (course check)                 numeric drift 38.574 us/d, max |numeric - analytic| 2.61e-07 ns, vis-viva vs components 3.7e-16
+  Galileo nominal                    numeric drift 40.796 us/d, max |numeric - analytic| 5.59e-07 ns, vis-viva vs components 4.1e-16
+  GSAT0201 (E18)                     numeric drift 39.671 us/d, max |numeric - analytic| 6.47e-05 ns, vis-viva vs components 9.0e-16
+  GSAT0201, e=0.170                  numeric drift 39.671 us/d, max |numeric - analytic| 6.87e-05 ns, vis-viva vs components 9.1e-16
+  Galileo nominal, monopole ground   numeric drift 40.764 us/d, max |numeric - analytic| 6.68e-07 ns, vis-viva vs components 4.1e-16
+
+J2 sensitivity (GSAT0201, 3 days):
+  integrator_check_max_r_err_m: 1.551e-05
+  j2_minus_kepler_slope_ns_per_day: 0.2064
+  j2_minus_kepler_residual_p2p_ns: 0.6848
+  orbit_r_min_km: 2.345e+04
+  orbit_r_max_km: 3.251e+04
