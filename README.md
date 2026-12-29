@@ -1,6 +1,6 @@
 # Relativity and the clock of a Galileo satellite
 
-Group G6C, Numerical Science IF.1204 (ISEP)
+
 
 A clock in orbit does not tick at the same rate as a clock on the ground:
 
